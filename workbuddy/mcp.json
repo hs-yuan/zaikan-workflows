@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "zaikan": {
+      "type": "streamableHttp",
+      "url": "https://api.zaikan.design/mcp/v1",
+      "headers": {
+        "Authorization": "Bearer ${ZAIKAN_API_KEY}"
+      },
+      "timeout": 30000
+    }
+  }
+}
