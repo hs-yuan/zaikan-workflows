@@ -18,7 +18,7 @@
    - Body (JSON):
      ```json
      {
-       "model_id": "video/v41",
+       "model_id": "video/v02",
        "resolution": "720p",
        "duration_sec": 4,
        "aspect_ratio": "16:9"
